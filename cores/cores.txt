@@ -18,6 +18,6 @@ mednafen_vb      | https://github.com/libretro/beetle-vb-libretro.git       | . 
 stella2014       | https://github.com/libretro/stella2014-libretro.git      | .                  | Makefile          |
 handy            | https://github.com/libretro/libretro-handy.git           | .                  | Makefile          |
 prboom           | https://github.com/libretro/libretro-prboom.git          | .                  | Makefile          |
-fbneo            | https://github.com/libretro/FBNeo.git                    | src/burner/libretro| Makefile          |
+fbneo            | https://github.com/libretro/FBNeo.git                    | src/burner/libretro| Makefile          | USE_CYCLONE=1
 mame2003_plus    | https://github.com/libretro/mame2003-plus-libretro.git   | .                  | Makefile          |
 mupen64plus_next | https://github.com/libretro/mupen64plus-libretro-nx.git  | .                  | Makefile          | platform=unix-armv-neon-softfloat GLES=1 FORCE_GLES=1
