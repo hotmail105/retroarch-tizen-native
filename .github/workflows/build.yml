@@ -35,7 +35,8 @@ jobs:
       - name: RetroArch source
         run: |
           git clone --depth 1 -b "$RA_TAG" https://github.com/libretro/RetroArch.git ra
-          python3 diagnostico.py
+          python3 corrigir_voltar.py 
+          python3 gamepad.py
           python3 native/apply.py ra
           sed -i 's|http://buildbot.libretro.com/assets/|http://192.168.10.3:8000/|' ra/config.def.h
           sed -i 's|\(DEFAULT_NETWORK_BUILDBOT_AUTO_EXTRACT_ARCHIVE\) true|\1 false|' ra/config.def.h
